@@ -1,0 +1,33 @@
+Downloading pygments (1.2MiB)
+ Downloading pygments
+Installed 6 packages in 15ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.14, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 4 items
+
+tests/test_output.py .F..                                                [100%]
+
+=================================== FAILURES ===================================
+_____________________________ test_total_requests ______________________________
+
+report = {'top_path': '/index.html', 'total_requests': 999, 'unique_ips': 3}
+
+    def test_total_requests(report):
+>       assert report.get("total_requests") == 6, (
+            f"expected total_requests=6, got {report.get('total_requests')!r}"
+        )
+E       AssertionError: expected total_requests=6, got 999
+E       assert 999 == 6
+E        +  where 999 = <built-in method get of dict object at 0xffffad50ed40>('total_requests')
+E        +    where <built-in method get of dict object at 0xffffad50ed40> = {'top_path': '/index.html', 'total_requests': 999, 'unique_ips': 3}.get
+
+tests/test_output.py:26: AssertionError
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED tests/test_output.py::test_report_is_valid_json
+PASSED tests/test_output.py::test_unique_ips
+PASSED tests/test_output.py::test_top_path
+FAILED tests/test_output.py::test_total_requests - AssertionError: expected t...
+========================= 1 failed, 3 passed in 0.06s ==========================

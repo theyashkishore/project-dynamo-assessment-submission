@@ -1,0 +1,60 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 0,
+            "failed": 4,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1782161463.5108254,
+            "stop": 1782161463.5595973
+        },
+        "tests": [
+            {
+                "name": "test_output.py::test_report_is_valid_json",
+                "status": "failed",
+                "duration": 0.00041000100000587736,
+                "start": 1782161463.551425,
+                "stop": 1782161463.5563703,
+                "retries": 0,
+                "file_path": "test_output.py",
+                "trace": "@pytest.fixture(scope=\"module\")\n    def report():\n>       assert REPORT.exists(), \"no /app/report.json found\"\nE       AssertionError: no /app/report.json found\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\n\ntests/test_output.py:14: AssertionError"
+            },
+            {
+                "name": "test_output.py::test_total_requests",
+                "status": "failed",
+                "duration": 0.00021108199999275712,
+                "start": 1782161463.55648,
+                "stop": 1782161463.5574365,
+                "retries": 0,
+                "file_path": "test_output.py",
+                "trace": "@pytest.fixture(scope=\"module\")\n    def report():\n>       assert REPORT.exists(), \"no /app/report.json found\"\nE       AssertionError: no /app/report.json found\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\n\ntests/test_output.py:14: AssertionError"
+            },
+            {
+                "name": "test_output.py::test_unique_ips",
+                "status": "failed",
+                "duration": 0.000193249999966838,
+                "start": 1782161463.5575175,
+                "stop": 1782161463.558385,
+                "retries": 0,
+                "file_path": "test_output.py",
+                "trace": "@pytest.fixture(scope=\"module\")\n    def report():\n>       assert REPORT.exists(), \"no /app/report.json found\"\nE       AssertionError: no /app/report.json found\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\n\ntests/test_output.py:14: AssertionError"
+            },
+            {
+                "name": "test_output.py::test_top_path",
+                "status": "failed",
+                "duration": 0.00024074999998902058,
+                "start": 1782161463.5584645,
+                "stop": 1782161463.5594127,
+                "retries": 0,
+                "file_path": "test_output.py",
+                "trace": "@pytest.fixture(scope=\"module\")\n    def report():\n>       assert REPORT.exists(), \"no /app/report.json found\"\nE       AssertionError: no /app/report.json found\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\n\ntests/test_output.py:14: AssertionError"
+            }
+        ]
+    }
+}

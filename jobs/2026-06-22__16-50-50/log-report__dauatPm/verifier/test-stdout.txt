@@ -1,0 +1,62 @@
+Downloading pygments (1.2MiB)
+ Downloading pygments
+Installed 6 packages in 6ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.14, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 4 items
+
+tests/test_output.py EEEE                                                [100%]
+
+==================================== ERRORS ====================================
+_________________ ERROR at setup of test_report_is_valid_json __________________
+
+    @pytest.fixture(scope="module")
+    def report():
+>       assert REPORT.exists(), "no /app/report.json found"
+E       AssertionError: no /app/report.json found
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+tests/test_output.py:14: AssertionError
+____________________ ERROR at setup of test_total_requests _____________________
+
+    @pytest.fixture(scope="module")
+    def report():
+>       assert REPORT.exists(), "no /app/report.json found"
+E       AssertionError: no /app/report.json found
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+tests/test_output.py:14: AssertionError
+______________________ ERROR at setup of test_unique_ips _______________________
+
+    @pytest.fixture(scope="module")
+    def report():
+>       assert REPORT.exists(), "no /app/report.json found"
+E       AssertionError: no /app/report.json found
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+tests/test_output.py:14: AssertionError
+_______________________ ERROR at setup of test_top_path ________________________
+
+    @pytest.fixture(scope="module")
+    def report():
+>       assert REPORT.exists(), "no /app/report.json found"
+E       AssertionError: no /app/report.json found
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+tests/test_output.py:14: AssertionError
+=========================== short test summary info ============================
+ERROR tests/test_output.py::test_report_is_valid_json - AssertionError: no /a...
+ERROR tests/test_output.py::test_total_requests - AssertionError: no /app/rep...
+ERROR tests/test_output.py::test_unique_ips - AssertionError: no /app/report....
+ERROR tests/test_output.py::test_top_path - AssertionError: no /app/report.js...
+============================== 4 errors in 0.05s ===============================
