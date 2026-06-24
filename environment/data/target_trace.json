@@ -1,0 +1,381 @@
+[
+  {
+    "span_id": "ROOT",
+    "service_name": "api-gateway",
+    "start_time_us": 0,
+    "end_time_us": 60000000,
+    "tags": {
+      "span.kind": "CLIENT"
+    }
+  },
+  {
+    "span_id": "AUTH",
+    "service_name": "auth-svc",
+    "start_time_us": 10000000,
+    "end_time_us": 60000000,
+    "tags": {
+      "span.kind": "SERVER"
+    },
+    "parent_span_id": "ROOT"
+  },
+  {
+    "span_id": "AUTH1",
+    "service_name": "auth-svc",
+    "start_time_us": 12000000,
+    "end_time_us": 30000000,
+    "tags": {},
+    "parent_span_id": "AUTH"
+  },
+  {
+    "span_id": "AUTH1a",
+    "service_name": "auth-svc",
+    "start_time_us": 13000000,
+    "end_time_us": 28000000,
+    "tags": {},
+    "parent_span_id": "AUTH1"
+  },
+  {
+    "span_id": "AUTH1b",
+    "service_name": "auth-svc",
+    "start_time_us": 15000000,
+    "end_time_us": 29000000,
+    "tags": {},
+    "parent_span_id": "AUTH1"
+  },
+  {
+    "span_id": "AUTH2",
+    "service_name": "auth-svc",
+    "start_time_us": 15000000,
+    "end_time_us": 58000000,
+    "tags": {},
+    "parent_span_id": "AUTH"
+  },
+  {
+    "span_id": "AUTH2a",
+    "service_name": "auth-svc",
+    "start_time_us": 16000000,
+    "end_time_us": 25000000,
+    "tags": {},
+    "parent_span_id": "AUTH2"
+  },
+  {
+    "span_id": "AUTH2a1",
+    "service_name": "auth-svc",
+    "start_time_us": 17000000,
+    "end_time_us": 24000000,
+    "tags": {},
+    "parent_span_id": "AUTH2a"
+  },
+  {
+    "span_id": "AUTH2a2",
+    "service_name": "auth-svc",
+    "start_time_us": 20000000,
+    "end_time_us": 24500000,
+    "tags": {},
+    "parent_span_id": "AUTH2a"
+  },
+  {
+    "span_id": "AUTH2b",
+    "service_name": "auth-svc",
+    "start_time_us": 20000000,
+    "end_time_us": 56000000,
+    "tags": {},
+    "parent_span_id": "AUTH2"
+  },
+  {
+    "span_id": "AUTH2b1",
+    "service_name": "auth-svc",
+    "start_time_us": 22000000,
+    "end_time_us": 54000000,
+    "tags": {},
+    "parent_span_id": "AUTH2b"
+  },
+  {
+    "span_id": "AUTH2b1a",
+    "service_name": "auth-svc",
+    "start_time_us": 24000000,
+    "end_time_us": 52000000,
+    "tags": {},
+    "parent_span_id": "AUTH2b1"
+  },
+  {
+    "span_id": "AUTH2b2",
+    "service_name": "auth-svc",
+    "start_time_us": 45000000,
+    "end_time_us": 55000000,
+    "tags": {},
+    "parent_span_id": "AUTH2b"
+  },
+  {
+    "span_id": "DATA0",
+    "service_name": "data-svc",
+    "start_time_us": 2000000,
+    "end_time_us": 59500000,
+    "tags": {},
+    "parent_span_id": "ROOT"
+  },
+  {
+    "span_id": "CACHE0",
+    "service_name": "cache-svc",
+    "start_time_us": 3000000,
+    "end_time_us": 58000000,
+    "tags": {},
+    "parent_span_id": "DATA0"
+  },
+  {
+    "span_id": "CACHE1",
+    "service_name": "cache-svc",
+    "start_time_us": 4000000,
+    "end_time_us": 50000000,
+    "tags": {},
+    "parent_span_id": "CACHE0"
+  },
+  {
+    "span_id": "CACHE1a",
+    "service_name": "cache-svc",
+    "start_time_us": 4500000,
+    "end_time_us": 44000000,
+    "tags": {},
+    "parent_span_id": "CACHE1"
+  },
+  {
+    "span_id": "CACHE1b",
+    "service_name": "cache-svc",
+    "start_time_us": 5000000,
+    "end_time_us": 42000000,
+    "tags": {},
+    "parent_span_id": "CACHE1"
+  },
+  {
+    "span_id": "CACHE2",
+    "service_name": "cache-svc",
+    "start_time_us": 5000000,
+    "end_time_us": 46000000,
+    "tags": {},
+    "parent_span_id": "CACHE1"
+  },
+  {
+    "span_id": "CACHE3",
+    "service_name": "cache-svc",
+    "start_time_us": 6000000,
+    "end_time_us": 42000000,
+    "tags": {},
+    "parent_span_id": "CACHE2"
+  },
+  {
+    "span_id": "CACHE4",
+    "service_name": "cache-svc",
+    "start_time_us": 7000000,
+    "end_time_us": 38000000,
+    "tags": {},
+    "parent_span_id": "CACHE3"
+  },
+  {
+    "span_id": "CACHE4a",
+    "service_name": "cache-svc",
+    "start_time_us": 8000000,
+    "end_time_us": 35000000,
+    "tags": {},
+    "parent_span_id": "CACHE4"
+  },
+  {
+    "span_id": "CACHE4b",
+    "service_name": "cache-svc",
+    "start_time_us": 10000000,
+    "end_time_us": 30000000,
+    "tags": {},
+    "parent_span_id": "CACHE4"
+  },
+  {
+    "span_id": "DATA1",
+    "service_name": "data-svc",
+    "start_time_us": 10000000,
+    "end_time_us": 59000000,
+    "tags": {},
+    "parent_span_id": "DATA0"
+  },
+  {
+    "span_id": "BILL0",
+    "service_name": "billing-svc",
+    "start_time_us": 11000000,
+    "end_time_us": 47000000,
+    "tags": {},
+    "parent_span_id": "DATA1"
+  },
+  {
+    "span_id": "BILL1",
+    "service_name": "billing-svc",
+    "start_time_us": 11500000,
+    "end_time_us": 46500000,
+    "tags": {},
+    "parent_span_id": "BILL0"
+  },
+  {
+    "span_id": "BILL2",
+    "service_name": "billing-svc",
+    "start_time_us": 12000000,
+    "end_time_us": 46000000,
+    "tags": {},
+    "parent_span_id": "BILL1"
+  },
+  {
+    "span_id": "BILL3",
+    "service_name": "billing-svc",
+    "start_time_us": 12500000,
+    "end_time_us": 45500000,
+    "tags": {},
+    "parent_span_id": "BILL2"
+  },
+  {
+    "span_id": "BILL4",
+    "service_name": "billing-svc",
+    "start_time_us": 13000000,
+    "end_time_us": 45000000,
+    "tags": {},
+    "parent_span_id": "BILL3"
+  },
+  {
+    "span_id": "BILL4a",
+    "service_name": "billing-svc",
+    "start_time_us": 14000000,
+    "end_time_us": 44500000,
+    "tags": {},
+    "parent_span_id": "BILL4"
+  },
+  {
+    "span_id": "BILL4b",
+    "service_name": "billing-svc",
+    "start_time_us": 14500000,
+    "end_time_us": 44000000,
+    "tags": {},
+    "parent_span_id": "BILL4"
+  },
+  {
+    "span_id": "DATA2a",
+    "service_name": "data-svc",
+    "start_time_us": 15000000,
+    "end_time_us": 57000000,
+    "tags": {},
+    "parent_span_id": "DATA1"
+  },
+  {
+    "span_id": "DATA2b",
+    "service_name": "data-svc",
+    "start_time_us": 20000000,
+    "end_time_us": 58800000,
+    "tags": {},
+    "parent_span_id": "DATA1"
+  },
+  {
+    "span_id": "DATA3",
+    "service_name": "data-svc",
+    "start_time_us": 21000000,
+    "end_time_us": 58500000,
+    "tags": {},
+    "parent_span_id": "DATA2b"
+  },
+  {
+    "span_id": "DATA3a",
+    "service_name": "data-svc",
+    "start_time_us": 22000000,
+    "end_time_us": 42000000,
+    "tags": {},
+    "parent_span_id": "DATA3"
+  },
+  {
+    "span_id": "DATA3a1",
+    "service_name": "data-svc",
+    "start_time_us": 23000000,
+    "end_time_us": 40000000,
+    "tags": {},
+    "parent_span_id": "DATA3a"
+  },
+  {
+    "span_id": "DATA3b",
+    "service_name": "data-svc",
+    "start_time_us": 22500000,
+    "end_time_us": 41000000,
+    "tags": {},
+    "parent_span_id": "DATA3"
+  },
+  {
+    "span_id": "DATA3b1",
+    "service_name": "data-svc",
+    "start_time_us": 23500000,
+    "end_time_us": 40000000,
+    "tags": {},
+    "parent_span_id": "DATA3b"
+  },
+  {
+    "span_id": "DATA4a",
+    "service_name": "data-svc",
+    "start_time_us": 22000000,
+    "end_time_us": 55000000,
+    "tags": {},
+    "parent_span_id": "DATA3"
+  },
+  {
+    "span_id": "DATA4a1",
+    "service_name": "data-svc",
+    "start_time_us": 23000000,
+    "end_time_us": 54000000,
+    "tags": {},
+    "parent_span_id": "DATA4a"
+  },
+  {
+    "span_id": "DATA4b",
+    "service_name": "data-svc",
+    "start_time_us": 25000000,
+    "end_time_us": 58200000,
+    "tags": {},
+    "parent_span_id": "DATA3"
+  },
+  {
+    "span_id": "DATA5",
+    "service_name": "data-svc",
+    "start_time_us": 26000000,
+    "end_time_us": 58000000,
+    "tags": {},
+    "parent_span_id": "DATA4b"
+  },
+  {
+    "span_id": "DATA5a",
+    "service_name": "data-svc",
+    "start_time_us": 27000000,
+    "end_time_us": 54000000,
+    "tags": {},
+    "parent_span_id": "DATA5"
+  },
+  {
+    "span_id": "DATA5a1",
+    "service_name": "data-svc",
+    "start_time_us": 28000000,
+    "end_time_us": 52000000,
+    "tags": {},
+    "parent_span_id": "DATA5a"
+  },
+  {
+    "span_id": "DATA5b",
+    "service_name": "data-svc",
+    "start_time_us": 30000000,
+    "end_time_us": 57000000,
+    "tags": {},
+    "parent_span_id": "DATA5"
+  },
+  {
+    "span_id": "DATA5b1",
+    "service_name": "data-svc",
+    "start_time_us": 32000000,
+    "end_time_us": 56000000,
+    "tags": {},
+    "parent_span_id": "DATA5b"
+  },
+  {
+    "span_id": "DATA5c",
+    "service_name": "data-svc",
+    "start_time_us": 35000000,
+    "end_time_us": 57500000,
+    "tags": {},
+    "parent_span_id": "DATA5"
+  }
+]

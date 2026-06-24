@@ -1,0 +1,33 @@
+[
+  {
+    "span_id": "r3",
+    "service_name": "api-gateway",
+    "start_time_us": 0,
+    "end_time_us": 10000000,
+    "tags": {}
+  },
+  {
+    "span_id": "a3",
+    "service_name": "cache-svc",
+    "start_time_us": 1000000,
+    "end_time_us": 4000000,
+    "tags": {},
+    "parent_span_id": "r3"
+  },
+  {
+    "span_id": "b3",
+    "service_name": "data-svc",
+    "start_time_us": 3000000,
+    "end_time_us": 9000000,
+    "tags": {},
+    "parent_span_id": "r3"
+  },
+  {
+    "span_id": "b3a",
+    "service_name": "data-svc",
+    "start_time_us": 3500000,
+    "end_time_us": 8500000,
+    "tags": {},
+    "parent_span_id": "b3"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "critical_path_service": "data-svc",
+  "critical_path_duration_ms": 7100,
+  "service_self_time_ms": {
+    "api-gateway": 900,
+    "auth-svc": 0,
+    "data-svc": 6200
+  },
+  "critical_path_span_ids": [
+    "r1",
+    "b1",
+    "b2"
+  ]
+}

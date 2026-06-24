@@ -1,0 +1,29 @@
+[
+  {
+    "span_id": "c2",
+    "service_name": "api-gateway",
+    "start_time_us": 0,
+    "end_time_us": 7200000,
+    "tags": {
+      "span.kind": "CLIENT"
+    }
+  },
+  {
+    "span_id": "s2",
+    "service_name": "auth-svc",
+    "start_time_us": -500000,
+    "end_time_us": 6500000,
+    "tags": {
+      "span.kind": "SERVER"
+    },
+    "parent_span_id": "c2"
+  },
+  {
+    "span_id": "s2a",
+    "service_name": "auth-svc",
+    "start_time_us": 500000,
+    "end_time_us": 4500000,
+    "tags": {},
+    "parent_span_id": "s2"
+  }
+]

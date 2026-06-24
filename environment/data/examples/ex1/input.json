@@ -1,0 +1,41 @@
+[
+  {
+    "span_id": "r1",
+    "service_name": "api-gateway",
+    "start_time_us": 0,
+    "end_time_us": 10000000,
+    "tags": {}
+  },
+  {
+    "span_id": "a1",
+    "service_name": "auth-svc",
+    "start_time_us": 100000,
+    "end_time_us": 7000000,
+    "tags": {},
+    "parent_span_id": "r1"
+  },
+  {
+    "span_id": "b1",
+    "service_name": "data-svc",
+    "start_time_us": 3000000,
+    "end_time_us": 9200000,
+    "tags": {},
+    "parent_span_id": "r1"
+  },
+  {
+    "span_id": "a2",
+    "service_name": "auth-svc",
+    "start_time_us": 200000,
+    "end_time_us": 6000000,
+    "tags": {},
+    "parent_span_id": "a1"
+  },
+  {
+    "span_id": "b2",
+    "service_name": "data-svc",
+    "start_time_us": 3500000,
+    "end_time_us": 8800000,
+    "tags": {},
+    "parent_span_id": "b1"
+  }
+]
